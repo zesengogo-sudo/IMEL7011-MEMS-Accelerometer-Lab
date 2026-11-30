@@ -1,0 +1,47 @@
+[
+  {
+    "case": "1_basic_baseline",
+    "passed": true,
+    "output": {
+      "m_kg": 1e-06,
+      "k_N_per_m": 39.478417604357425,
+      "b_N_s_per_m": 0.00879645943005142,
+      "fn_hz": 1000.0,
+      "zeta": 0.7,
+      "static_sensitivity_um_per_g": 0.24840534639153297,
+      "x_ss_sim_um": 0.24840534639153,
+      "overshoot_pct": 4.598793485142605,
+      "settling_2pct_ms": 0.9519999999999997,
+      "bw_3db_hz": 1010.174304357609,
+      "bw_1pct_hz": 404.96969924248106
+    }
+  },
+  {
+    "case": "2_changed_boga2009",
+    "passed": true,
+    "analytical_overshoot_pct": 6.518791833486157,
+    "output": {
+      "m_kg": 1.67e-07,
+      "k_N_per_m": 25.36,
+      "b_N_s_per_m": 0.0027,
+      "fn_hz": 1961.26609524608,
+      "zeta": 0.6559955726621265,
+      "static_sensitivity_um_per_g": 0.0645784917192429,
+      "x_ss_sim_um": 0.06457849171924261,
+      "overshoot_pct": 6.518728054058625,
+      "settling_2pct_ms": 0.4879999999999997,
+      "bw_3db_hz": 2102.342383559589,
+      "bw_1pct_hz": 1141.414460361509
+    }
+  },
+  {
+    "case": "3_boundary_invalid_inputs",
+    "passed": true,
+    "missing_b_stderr": {
+      "error": "Provide either (--fn-hz and --zeta) or (--k and --b)."
+    },
+    "negative_fn_stderr": {
+      "error": "Parameter 'fn_hz' must be > 0."
+    }
+  }
+]
